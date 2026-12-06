@@ -1,5 +1,1 @@
--- Script made by QFastly
--- Script only to test and learn, if you actually need something good and universal i reccomend Infinite yield.
-local player = game:GetService("Players").LocalPlayer
-local GUI = nil
-GUI = Instance.new("ScreenGui", localPlayer:WaitForChild("PlayerGui"))
+
